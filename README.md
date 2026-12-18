@@ -12,7 +12,7 @@ My work spans full-stack development, open-source tools, and LLM research. Build
 
 ### My research at the Penn State NLP Lab
 
-LLM activation steering and evaluation through undergraduate research at **Penn State's NLP Lab**, working with Qwen and Gemma models.
+LLM activation steering and evaluation through undergraduate research at **Penn State's NLP Lab**, working with open-source models.
 
 **Tools I work with:** TypeScript · Python · React · Next.js · React Native · Node.js · MongoDB · vLLM
 
